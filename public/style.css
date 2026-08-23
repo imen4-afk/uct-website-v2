@@ -730,6 +730,7 @@ h2.section-title.is-visible { background-size: 100% 100%; }
 
 /* ── CTF ── */
 .ctf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 2rem; }
+#ctf > .section-inner > .btn-primary { margin-top: 1.6rem; }
 .ctf-card {
   background: var(--surface); padding: 1.6rem; border-radius: 16px;
   border: 1px solid var(--border);
