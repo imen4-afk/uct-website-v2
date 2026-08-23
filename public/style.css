@@ -779,46 +779,44 @@ h2.section-title.is-visible { background-size: 100% 100%; }
 .people-scroller {
   position: relative;
   overflow: hidden;
-  height: 460px;
   margin-top: 2rem;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
-}
-@media (min-width: 768px) {
-  .people-scroller { height: 660px; }
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
 }
 
 .people-track {
+  display: flex;
+  width: max-content;
   will-change: transform;
   animation-name: people-marquee;
   animation-duration: var(--marquee-duration, 70s);
   animation-timing-function: linear;
   animation-iteration-count: infinite;
 }
-.people-track-up { animation-direction: normal; }
-.people-track-down { animation-direction: reverse; }
+.people-track-left { animation-direction: normal; }
+.people-track-right { animation-direction: reverse; }
 
 @keyframes people-marquee {
   from { transform: translate3d(0, 0, 0); }
-  to { transform: translate3d(0, -50%, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
 }
 
 .people-grid {
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
+  display: flex;
+  flex-wrap: nowrap;
   gap: 1.25rem;
-  padding-bottom: 1.25rem;
+  padding-right: 1.25rem;
 }
-@media (min-width: 640px) { .people-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1024px) { .people-grid { grid-template-columns: repeat(4, 1fr); } }
-@media (min-width: 1280px) { .people-grid { grid-template-columns: repeat(5, 1fr); } }
 
 .person-card {
   display: flex; flex-direction: column; overflow: hidden; text-align: left;
+  flex: 0 0 200px; width: 200px;
   border-radius: 14px; border: 1px solid #1c3a5e;
   background: linear-gradient(180deg, #0c2745 0%, #091e36 100%);
   transition: border-color .3s ease, transform .3s ease;
 }
+@media (min-width: 640px) { .person-card { flex-basis: 230px; width: 230px; } }
+@media (min-width: 1024px) { .person-card { flex-basis: 250px; width: 250px; } }
 .person-card:hover { border-color: #a8843c; transform: translateY(-3px); }
 
 .person-photo-frame { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #0c2745; }
