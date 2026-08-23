@@ -804,19 +804,19 @@ h2.section-title.is-visible { background-size: 100% 100%; }
 .people-grid {
   display: flex;
   flex-wrap: nowrap;
-  gap: 1.25rem;
-  padding-right: 1.25rem;
+  gap: 1rem;
+  padding-right: 1rem;
 }
 
 .person-card {
   display: flex; flex-direction: column; overflow: hidden; text-align: left;
-  flex: 0 0 200px; width: 200px;
+  flex: 0 0 160px; width: 160px;
   border-radius: 14px; border: 1px solid #1c3a5e;
   background: linear-gradient(180deg, #0c2745 0%, #091e36 100%);
   transition: border-color .3s ease, transform .3s ease;
 }
-@media (min-width: 640px) { .person-card { flex-basis: 230px; width: 230px; } }
-@media (min-width: 1024px) { .person-card { flex-basis: 250px; width: 250px; } }
+@media (min-width: 640px) { .person-card { flex-basis: 185px; width: 185px; } }
+@media (min-width: 1024px) { .person-card { flex-basis: 200px; width: 200px; } }
 .person-card:hover { border-color: #a8843c; transform: translateY(-3px); }
 
 .person-photo-frame { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #0c2745; }
