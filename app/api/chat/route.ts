@@ -30,7 +30,7 @@ const KNOWLEDGE_BASE = `
 - Full name: Unmasking Cyber Threats — 2nd Edition (UCT 2.0)
 - Type: National Cybersecurity Congress
 - Dates: 26–27 September 2026
-- Location: Mahdia, Tunisia (exact venue shared with registered participants)
+- Location: Monastir Center, Monastir, Tunisia (https://center.hotels-monastir.com/fr/)
 - Organizer: IEEE Computer Science Chapter at ISIMA Student Branch
 - Tracks: Overnight CTF + Technical Challenge (in parallel)
 - Round table with prominent cybersecurity experts
@@ -49,7 +49,7 @@ Day 1 (Sep 26):
 
 Day 2 (Sep 27):
   09:00 – End of CTF & Breakfast
-  09:30 – Tour of Mahdia OR Murder Mystery Game (participant choice)
+  09:30 – Tour of Monastir OR Murder Mystery Game (participant choice)
   12:00 – Lunch
   13:00 – Technical Challenge pitching (jury evaluation)
   15:00 – Break
@@ -77,9 +77,10 @@ Day 2 (Sep 27):
 - Applications open until July 13 — form in the Ambassadors section of the website
 
 --- REGISTRATION ---
-- General registration not yet open
+- Registration is officially open!
+- Register here: https://docs.google.com/forms/d/1T696Uig7jFKDXsN3dRzcdO9Mdaz_iS-8KfTRT4AJJ6Q/viewform
 - Ambassador applications open until July 13
-- Follow @ieee.uct on Instagram for the announcement
+- Follow @ieee.uct on Instagram for updates
 
 --- SPEAKERS & PARTNERS ---
 - Lineup being finalized — prominent figures from Tunisia's cybersecurity scene
@@ -128,7 +129,7 @@ export async function POST(req: Request) {
     );
   }
 
-  console.log('[Touhemi] API key present:', !!apiKey, '| model: openai/gpt-oss-20b:free');
+  console.log('[Touhemi] API key present:', !!apiKey, '| model: nvidia/nemotron-3-super-120b-a12b:free');
 
   const messages = [
     { role: "system", content: SYSTEM_PROMPT },
@@ -147,7 +148,7 @@ export async function POST(req: Request) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "openai/gpt-oss-20b:free",
+        model: "nvidia/nemotron-3-super-120b-a12b:free",
         max_tokens: 800,
         messages,
         stream: true,
